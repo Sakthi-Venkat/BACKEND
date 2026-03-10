@@ -1,0 +1,10 @@
+donor_company,party,amount_inr,contract_value_inr,contract_date,risk_score,risk_level
+Megha Engineering,Party B,100000000,1200000000,2023-03-01,100,HIGH
+Future Gaming Pvt Ltd,Party A,200000000,800000000,2023-04-05,100,HIGH
+Sunrise Pharma,Party C,30000000,300000000,2023-04-15,70,MEDIUM
+GreenEnergy Corp,Party B,80000000,1000000000,2023-05-02,100,HIGH
+Metro BuildTech,Party A,60000000,700000000,2023-05-30,100,HIGH
+Qwik Supply Chain,Party D,120000000,200000000,2023-06-20,100,HIGH
+Nova Telecom,Party C,40000000,450000000,2023-07-12,70,MEDIUM
+Silverline Industries,Party B,90000000,650000000,2023-07-28,100,HIGH
+Global Agro Pvt Ltd,Party A,25000000,150000000,2023-08-15,70,MEDIUM
